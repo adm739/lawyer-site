@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Адвокат Олександр Субботін — юридична допомога</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Адвокат Олександр Субботін. 20 років юридичного досвіду. Податкові, кримінальні справи, захист бізнесу.">
+  <meta name="keywords" content="адвокат Київ, юридичні послуги, кримінальний адвокат, податковий адвокат">
+  <meta name="author" content="Олександр Субботін">
+
+  <!-- Preconnect для швидшого завантаження шрифтів та іконок -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Kurale&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --yellow: #fff6cc;
+      --blue:   #83e0ea;
+      --cta:    #ff6060;
+      --dark:   #2b2b2b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Kurale', serif;
+      background: var(--yellow);
+      color: var(--dark);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* HEADER & FOOTER */
+    header, footer {
+      background: var(--blue);
+      padding: 20px;
+    }
+
+    .header-inner, .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo a {
+      text-decoration: none;
+      color: inherit;
+      font-weight: bold;
+      line-height: 1.2;
+    }
+
+    .lang-switch img {
+      width: 32px;
+      height: 22px;
+      object-fit: cover;
+      margin-left: 10px;
+      cursor: pointer;
+      border: 1px solid #ddd;
+      border-radius: 3px;
+    }
+
+    /* MAIN CONTENT */
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 50px 20px 70px;
+    }
+
+    .motto {
+      font-family: 'UnifrakturMaguntia', cursive;
+      font-size: 38px;
+      text-align: center;
+      margin-bottom: 50px;
+      line-height: 1.25;
+      animation: fadeUp 1s ease forwards;
+    }
+.hero-photo {
+  width: 100%;
+  margin: 0 0 40px 0;
+  background: var(--yellow);
+}
+
+.hero-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: var(--yellow);    /* або той самий колір, що й body */
+  padding: 0;                   /* на всяк випадок */
+}
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      animation: fadeUp 1.2s ease forwards;
+    }
+
+    .text {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    ul {
+      padding-left: 24px;
+      margin: 16px 0;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    /* CONTACT WIDGET */
+    .contact-widget {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 1000;
+    }
+
+    .contact-bubble {
+      position: absolute;
+      right: 70px;
+      bottom: 16px;
+      background: #fff;
+      padding: 8px 14px;
+      border-radius: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      font-size: 14px;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .contact-main {
+      width: 60px;
+      height: 60px;
+      background: var(--cta);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(255,96,96,0.5);
+      transition: transform 0.25s;
+    }
+
+    .contact-main:hover {
+      transform: scale(1.08);
+    }
+
+    .contact-options {
+      display: none;
+      flex-direction: column;
+      margin-bottom: 12px;
+    }
+
+    .contact-options a {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-decoration: none;
+      margin-top: 10px;
+      position: relative;
+      transition: transform 0.25s;
+    }
+
+    .contact-options a:hover {
+      transform: scale(1.1);
+    }
+
+    .email   { background: #555; }
+    .phone   { background: #0077cc; }
+    .whatsapp{ background: #25D366; }
+    .viber   { background: #7360f2; }
+
+    .contact-options a span {
+      position: absolute;
+      right: 70px;
+      background: #000;
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 13px;
+      opacity: 0;
+      transition: opacity 0.2s;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .contact-options a:hover span {
+      opacity: 1;
+    }
+
+    /* FOOTER TEXT */
+    .footer-note {
+      color: #fff;
+      font-size: 13px;
+      margin-top: 20px;
+      text-align: center;
+      opacity: 0.9;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ──────────────────────────────────────────────── */
+    /*                Мобільна адаптивність             */
+    /* ──────────────────────────────────────────────── */
+
+    @media (max-width: 860px) {
+      .motto {
+        font-size: 28px;
+        margin-bottom: 40px;
+      }
+
+      main {
+        padding: 40px 16px 60px;
+      }
+
+      .hero-photo {
+        margin-bottom: 40px;
+        border-radius: 0;
+      }
+
+      .hero-photo img {
+        aspect-ratio: 4 / 3;
+        object-position: center 35%;
+      }
+
+      .content {
+        flex-direction: column;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .motto {
+        font-size: 22px;
+      }
+
+      header, footer {
+        padding: 16px;
+      }
+
+      .header-inner, .footer-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+      }
+
+      .lang-switch {
+        margin-top: 6px;
+      }
+
+      .contact-main {
+        width: 64px;
+        height: 64px;
+        font-size: 1.5rem;
+      }
+
+      .contact-bubble {
+        right: 80px;
+        bottom: 20px;
+        font-size: 13px;
+        padding: 6px 12px;
+      }
+
+      .contact-options a {
+        width: 60px;
+        height: 60px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .motto {
+        font-size: 19px;
+      }
+
+      .text p, .text li {
+        font-size: 15.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <a href="index.html">Advocate<br>Олександр Субботін</a>
+    </div>
+    <div class="lang-switch">
+      <a href="index.html"><img src="https://flagcdn.com/w40/ua.png" alt="Українська"></a>
+      <a href="en.html"><img src="https://flagcdn.com/w40/gb.png" alt="English"></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="motto">Victory belongs to the experienced</div>
+
+  <div class="hero-photo">
+    <img src="assets/img/IMG_05011.jpg" alt="Адвокат Олександр Субботін" loading="lazy">
+  </div>
+
+  <div class="content">
+    <div class="text">
+      <p><strong>Фахівець з 20-річним юридичним стажем</strong></p>
+      <p><strong>Спеціалізація:</strong></p>
+      <ul>
+        <li>Медичні помилки</li>
+        <li>Податкові питання</li>
+        <li>Економічні та антикорупційні кримінальні провадження</li>
+        <li>Безпека та захист бізнесу</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="logo">
+      <a href="index.html">Адвокат<br>Олександр Субботін</a>
+    </div>
+    <div>
+      <p><i class="fa-solid fa-envelope"></i> olexandr.subbotin@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +380 96 371 85 96</p>
+      <p><i class="fa-solid fa-location-dot"></i> Україна, м. Київ</p>
+    </div>
+  </div>
+  <div class="footer-note">
+    Адвокат Олександр Субботін, свідоцтво на право зайняття адвокатською діяльністю №3404 від 26.06.2008
+  </div>
+</footer>
+
+<!-- CONTACT WIDGET -->
+<div class="contact-widget">
+  <div class="contact-options" id="contacts">
+    <a class="phone" href="tel:+380963718596" title="Зателефонувати">
+      <i class="fa-solid fa-phone"></i>
+      <span>Телефон</span>
+    </a>
+    <a class="email" href="mailto:olexandr.subbotin@gmail.com" title="Написати email">
+      <i class="fa-solid fa-envelope"></i>
+      <span>Email</span>
+    </a>
+    <a class="whatsapp" href="https://wa.me/380963718596" target="_blank" title="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>WhatsApp</span>
+    </a>
+    <a class="viber" href="viber://chat?number=%2B380963718596" title="Viber">
+      <i class="fa-brands fa-viber"></i>
+      <span>Viber</span>
+    </a>
+  </div>
+
+  <div class="contact-bubble">Зв’язатись</div>
+
+  <div class="contact-main" onclick="toggleContacts()">
+    <i class="fa-solid fa-comment"></i>
+  </div>
+</div>
+
+<script>
+function toggleContacts() {
+  const el = document.getElementById('contacts');
+  el.style.display = (el.style.display === 'flex') ? 'none' : 'flex';
+}
+</script>
+
+</body>
+</html>
